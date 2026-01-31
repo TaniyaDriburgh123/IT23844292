@@ -1,0 +1,452 @@
+{
+  "positiveTests": [
+    {
+      "id": "Pos_Fun_0001",
+      "name": "Simple sentence - present tense",
+      "lengthType": "S",
+      "input": "mama gedhara yanavaa.",
+      "expectedOutput": "මම ගෙදර යනවා.",
+      "category": {
+        "inputType": "Daily language usage • Simple sentence • S (≤30 characters) • Accuracy validation",
+        "sentenceFocus": "",
+        "qualityFocus": ""
+      }
+    },
+    {
+      "id": "Pos_Fun_0002",
+      "name": "Compound sentence",
+      "lengthType": "M",
+      "input": "mama gedhara yanavaa, haebaeyi vahina nisaa dhaenna yannee naee.",
+      "expectedOutput": "මම ගෙදර යනවා, හැබැයි වහින නිසා දැන්න යන්නේ නැහැ.",
+      "category": {
+        "inputType": "Daily language usage • Compound sentence • M (31–299 characters) • Accuracy validation",
+        "sentenceFocus": "",
+        "qualityFocus": ""
+      }
+    },
+    {
+      "id": "Pos_Fun_0003",
+      "name": "Complex sentence",
+      "lengthType": "M",
+      "input": "oya enavaanam mama balan innavaa.",
+      "expectedOutput": "ඔය එනවානම් මම බලන් ඉන්නවා.",
+      "category": {
+        "inputType": "Daily language usage • Complex sentence • M (31–299 characters) • Accuracy validation",
+        "sentenceFocus": "",
+        "qualityFocus": ""
+      }
+    },
+    {
+      "id": "Pos_Fun_0004",
+      "name": "Interrogative question",
+      "lengthType": "S",
+      "input": "oyaata kohomadha?",
+      "expectedOutput": "ඔයාට කොහොමද?",
+      "category": {
+        "inputType": "Greeting / request / response • Interrogative (question) • S (≤30 characters) • Accuracy validation",
+        "sentenceFocus": "",
+        "qualityFocus": ""
+      }
+    },
+    {
+      "id": "Pos_Fun_0005",
+      "name": "Imperative command",
+      "lengthType": "S",
+      "input": "vahaama enna.",
+      "expectedOutput": "වහාම එන්න.",
+      "category": {
+        "inputType": "Daily language usage • Imperative (command) • S (≤30 characters) • Accuracy validation",
+        "sentenceFocus": "",
+        "qualityFocus": ""
+      }
+    },
+    {
+      "id": "Pos_Fun_0006",
+      "name": "Positive sentence form",
+      "lengthType": "S",
+      "input": "mama ehema karanavaa.",
+      "expectedOutput": "මම එහෙම කරනවා.",
+      "category": {
+        "inputType": "Daily language usage • Simple sentence • S (≤30 characters) • Accuracy validation",
+        "sentenceFocus": "",
+        "qualityFocus": ""
+      }
+    },
+    {
+      "id": "Pos_Fun_0007",
+      "name": "Negative sentence form",
+      "lengthType": "S",
+      "input": "mama ehema karannee naehae.",
+      "expectedOutput": "මම එහෙම කරන්නේ නැහැ.",
+      "category": {
+        "inputType": "Daily language usage • Negation (negative form) • S (≤30 characters) • Accuracy validation",
+        "sentenceFocus": "",
+        "qualityFocus": ""
+      }
+    },
+    {
+      "id": "Pos_Fun_0008",
+      "name": "Greeting",
+      "lengthType": "S",
+      "input": "aayuboovan!",
+      "expectedOutput": "සුබ උදැසනක්!",
+      "category": {
+        "inputType": "Greeting / request / response • Simple sentence • S (≤30 characters) • Accuracy validation",
+        "sentenceFocus": "",
+        "qualityFocus": ""
+      }
+    },
+    {
+      "id": "Pos_Fun_0009",
+      "name": "Polite request",
+      "lengthType": "M",
+      "input": "karuNaakaralaa mata podi udhavvak karanna puLuvandha?",
+      "expectedOutput": "කරුණාකරලා මට පොඩි උදව්වක් කරන්න පුළුවන්ද?",
+      "category": {
+        "inputType": "Greeting / request / response • Interrogative (question) • M (31–299 characters) • Accuracy validation",
+        "sentenceFocus": "",
+        "qualityFocus": ""
+      }
+    },
+    {
+      "id": "Pos_Fun_0010",
+      "name": "Informal phrasing",
+      "lengthType": "S",
+      "input": "eeyi, ooka dhiyan.",
+      "expectedOutput": "ඒයි, ඕක දියන්.",
+      "category": {
+        "inputType": "Slang / informal language • Simple sentence • S (≤30 characters) • Accuracy validation",
+        "sentenceFocus": "",
+        "qualityFocus": ""
+      }
+    },
+    {
+      "id": "Pos_Fun_0011",
+      "name": "Daily expression",
+      "lengthType": "S",
+      "input": "mata nidhimathayi.",
+      "expectedOutput": "මට නිදිමතයි.",
+      "category": {
+        "inputType": "Daily language usage • Simple sentence • S (≤30 characters) • Accuracy validation",
+        "sentenceFocus": "",
+        "qualityFocus": ""
+      }
+    },
+    {
+      "id": "Pos_Fun_0012",
+      "name": "Multi-word expression",
+      "lengthType": "S",
+      "input": "kaeema kanna baya naee.",
+      "expectedOutput": "කෑම කන්න බය නැහැ.",
+      "category": {
+        "inputType": "Word combination / phrase pattern • Simple sentence • S (≤30 characters) • Accuracy validation",
+        "sentenceFocus": "",
+        "qualityFocus": ""
+      }
+    },
+    {
+      "id": "Pos_Fun_0013",
+      "name": "Proper spacing sentence",
+      "lengthType": "S",
+      "input": "mama gedhara yanavaa.",
+      "expectedOutput": "මම ගෙදර යනවා.",
+      "category": {
+        "inputType": "Formatting (spaces / line breaks / paragraph) • Simple sentence • S (≤30 characters) • Accuracy validation",
+        "sentenceFocus": "",
+        "qualityFocus": ""
+      }
+    },
+    {
+      "id": "Pos_Fun_0014",
+      "name": "Repeated words for emphasis",
+      "lengthType": "S",
+      "input": "hari hari eka eka.",
+      "expectedOutput": "හරි හරි එක එක.",
+      "category": {
+        "inputType": "Word combination / phrase pattern • Simple sentence • S (≤30 characters) • Accuracy validation",
+        "sentenceFocus": "",
+        "qualityFocus": ""
+      }
+    },
+    {
+      "id": "Pos_Fun_0015",
+      "name": "Past tense",
+      "lengthType": "S",
+      "input": "mama iyee gedhara giyaa.",
+      "expectedOutput": "මම ඉයේ ගෙදර ගියා.",
+      "category": {
+        "inputType": "Daily language usage • Past tense • S (≤30 characters) • Accuracy validation",
+        "sentenceFocus": "",
+        "qualityFocus": ""
+      }
+    },
+    {
+      "id": "Pos_Fun_0016",
+      "name": "Present tense",
+      "lengthType": "S",
+      "input": "api kaeema kanavaa.",
+      "expectedOutput": "අපි කෑම කනවා.",
+      "category": {
+        "inputType": "Daily language usage • Present tense • S (≤30 characters) • Accuracy validation",
+        "sentenceFocus": "",
+        "qualityFocus": ""
+      }
+    },
+    {
+      "id": "Pos_Fun_0017",
+      "name": "Future tense",
+      "lengthType": "S",
+      "input": "api iiLaGa sathiyee gedhara yamu.",
+      "expectedOutput": "අපි ඉල්ලග සතියේ ගෙදර යමු.",
+      "category": {
+        "inputType": "Daily language usage • Future tense • S (≤30 characters) • Accuracy validation",
+        "sentenceFocus": "",
+        "qualityFocus": ""
+      }
+    },
+    {
+      "id": "Pos_Fun_0018",
+      "name": "Singular pronoun",
+      "lengthType": "S",
+      "input": "eyaa gedhara giyaa.",
+      "expectedOutput": "ඒයා ගෙදර ගියා.",
+      "category": {
+        "inputType": "Daily language usage • Pronoun variation (I/you/we/they) • S (≤30 characters) • Accuracy validation",
+        "sentenceFocus": "",
+        "qualityFocus": ""
+      }
+    },
+    {
+      "id": "Pos_Fun_0019",
+      "name": "Plural pronoun",
+      "lengthType": "S",
+      "input": "eyaalaa enavaa.",
+      "expectedOutput": "ඒයාලා එනවා.",
+      "category": {
+        "inputType": "Daily language usage • Plural form • S (≤30 characters) • Accuracy validation",
+        "sentenceFocus": "",
+        "qualityFocus": ""
+      }
+    },
+    {
+      "id": "Pos_Fun_0020",
+      "name": "Polite request variation",
+      "lengthType": "S",
+      "input": "karuNaakara eeka dhenavadha?",
+      "expectedOutput": "කරුණාකර ඒක දෙනවද?",
+      "category": {
+        "inputType": "Greeting / request / response • Interrogative (question) • S (≤30 characters) • Accuracy validation",
+        "sentenceFocus": "",
+        "qualityFocus": ""
+      }
+    },
+    {
+      "id": "Pos_Fun_0021",
+      "name": "English technical term",
+      "lengthType": "M",
+      "input": "Zoom meeting ekak thiyennee.",
+      "expectedOutput": "Zoom meeting එකක් තියෙන්නේ.",
+      "category": {
+        "inputType": "Mixed Singlish + English • Simple sentence • M (31–299 characters) • Accuracy validation",
+        "sentenceFocus": "",
+        "qualityFocus": ""
+      }
+    },
+    {
+      "id": "Pos_Fun_0022",
+      "name": "Place names preserved",
+      "lengthType": "M",
+      "input": "api trip eka Kandy valata yamudha.",
+      "expectedOutput": "අපි trip එක Kandy වලට යමුද.",
+      "category": {
+        "inputType": "Names / places / common English words • Interrogative (question) • M (31–299 characters) • Accuracy validation",
+        "sentenceFocus": "",
+        "qualityFocus": ""
+      }
+    },
+    {
+      "id": "Pos_Fun_0023",
+      "name": "Punctuation marks",
+      "lengthType": "S",
+      "input": "meeka hariyata vaeda karanavaadha?",
+      "expectedOutput": "මේක හරියට වැඩ කරනවාද?",
+      "category": {
+        "inputType": "Punctuation / numbers • Interrogative (question) • S (≤30 characters) • Accuracy validation",
+        "sentenceFocus": "",
+        "qualityFocus": ""
+      }
+    },
+    {
+      "id": "Pos_Fun_0024",
+      "name": "Currency format",
+      "lengthType": "S",
+      "input": "Rs. 5343",
+      "expectedOutput": "රු. 5343",
+      "category": {
+        "inputType": "Punctuation / numbers • Simple sentence • S (≤30 characters) • Accuracy validation",
+        "sentenceFocus": "",
+        "qualityFocus": ""
+      }
+    }
+  ],
+  "negativeTests": [
+    {
+      "id": "Neg_Fun_0001",
+      "name": "Joined words (missing spaces)",
+      "lengthType": "S",
+      "input": "mamagedharayanavaa",
+      "expectedOutput": "මම ගෙදර යනවා",
+      "category": {
+        "inputType": "Typographical error handling • Simple sentence • S (≤30 characters) • Robustness validation",
+        "sentenceFocus": "",
+        "qualityFocus": ""
+      },
+      "expectedIssue": "මම ගෙදර යනවා"
+    },
+    {
+      "id": "Neg_Fun_0002",
+      "name": "Mixed slang with English",
+      "lengthType": "M",
+      "input": "ela machan! supiri!! Zoom link eka evanna.",
+      "expectedOutput": "එල මචන්! සුපිරි!! Zoom link එක එවන්න.",
+      "category": {
+        "inputType": "Slang / informal language • Simple sentence • M (31–299 characters) • Robustness validation",
+        "sentenceFocus": "",
+        "qualityFocus": ""
+      },
+      "expectedIssue": "එල මචන්! සුපිරි!! Zoom link එක එවන්න."
+    },
+    {
+      "id": "Neg_Fun_0003",
+      "name": "Complex punctuation",
+      "lengthType": "S",
+      "input": "oyaata kohomadha? enna kiyala adhaari.",
+      "expectedOutput": "ඔයාට කොහොමද? එන්න කියලා ආදාරි.",
+      "category": {
+        "inputType": "Punctuation / numbers • Complex sentence • S (≤30 characters) • Robustness validation",
+        "sentenceFocus": "",
+        "qualityFocus": ""
+      },
+      "expectedIssue": "ඔයාට කොහොමද? එන්න කියලා ආදාරි."
+    },
+    {
+      "id": "Neg_Fun_0004",
+      "name": "Multiple spaces handling",
+      "lengthType": "S",
+      "input": "mama gedhara  yanavaa.",
+      "expectedOutput": "මම ගෙදර යනවා.",
+      "category": {
+        "inputType": "Formatting (spaces / line breaks / paragraph) • Simple sentence • S (≤30 characters) • Robustness validation",
+        "sentenceFocus": "",
+        "qualityFocus": ""
+      },
+      "expectedIssue": "මම ගෙදර යනවා."
+    },
+    {
+      "id": "Neg_Fun_0005",
+      "name": "English abbreviation",
+      "lengthType": "S",
+      "input": "OTP eka ennee naehae.",
+      "expectedOutput": "OTP එක එන්නේ නැහැ.",
+      "category": {
+        "inputType": "Mixed Singlish + English • Simple sentence • S (≤30 characters) • Robustness validation",
+        "sentenceFocus": "",
+        "qualityFocus": ""
+      },
+      "expectedIssue": "OTP එක එන්නේ නැහැ."
+    },
+    {
+      "id": "Neg_Fun_0006",
+      "name": "Time format conversion",
+      "lengthType": "S",
+      "input": "7.30 AM",
+      "expectedOutput": "7.30 AM",
+      "category": {
+        "inputType": "Punctuation / numbers • Simple sentence • S (≤30 characters) • Robustness validation",
+        "sentenceFocus": "",
+        "qualityFocus": ""
+      },
+      "expectedIssue": "7.30 AM"
+    },
+    {
+      "id": "Neg_Fun_0007",
+      "name": "Long input with mixed content",
+      "lengthType": "L",
+      "input": "dhitvaa suLi kuNaatuva samaGa aethi vuu gQQvathura saha naayayaee m heethuven maarga sQQvarDhana aDhikaariya sathu maarga kotas 430k vinaashayata pathva aethi athara, ehi samastha dhiga pramaNaya kiloomiitar 300k pamaNa vana bava pravaahana,mahaamaarga saha naagarika sQQvarDhana amaathYA bimal rathnaayaka saDHahan kaLeeya.",
+      "expectedOutput": "(Expected: mixed Sinhala/English preserved)",
+      "category": {
+        "inputType": "Formatting (spaces / line breaks / paragraph) • Compound sentence • L (≥300 characters) • Robustness validation",
+        "sentenceFocus": "",
+        "qualityFocus": ""
+      },
+      "expectedIssue": "(Expected: mixed Sinhala/English preserved)"
+    },
+    {
+      "id": "Neg_Fun_0008",
+      "name": "Informal chat-style abbreviation",
+      "lengthType": "S",
+      "input": "Thx machan!",
+      "expectedOutput": "Thanks මචන්!",
+      "category": {
+        "inputType": "Slang / informal language • Simple sentence • S (≤30 characters) • Robustness validation",
+        "sentenceFocus": "",
+        "qualityFocus": ""
+      },
+      "expectedIssue": "Thanks මචන්!"
+    },
+    {
+      "id": "Neg_Fun_0009",
+      "name": "Date format variation",
+      "lengthType": "S",
+      "input": "25/12/2025",
+      "expectedOutput": "25/12/2025",
+      "category": {
+        "inputType": "Punctuation / numbers • Simple sentence • S (≤30 characters) • Robustness validation",
+        "sentenceFocus": "",
+        "qualityFocus": ""
+      },
+      "expectedIssue": "25/12/2025"
+    },
+    {
+      "id": "Neg_Fun_0010",
+      "name": "Extreme slang phrase",
+      "lengthType": "M",
+      "input": "adoo vaedak baaragaththaanam eeka hariyata karapanko bQQ.",
+      "expectedOutput": "අදූ වැඩක් බාරගත්තානම් ඒක හරියට කරපන්කෝ බ්QQ.",
+      "category": {
+        "inputType": "Slang / informal language • Complex sentence • M (31–299 characters) • Robustness validation",
+        "sentenceFocus": "",
+        "qualityFocus": ""
+      },
+      "expectedIssue": "අදූ වැඩක් බාරගත්තානම් ඒක හරියට කරපන්කෝ බ්QQ."
+    }
+  ],
+  "uiTests": [
+    {
+      "id": "Pos_UI_0001",
+      "name": "Real-time Sinhala output update",
+      "lengthType": "S",
+      "input": "mama gedhara yanavaa",
+      "expectedOutput": "Sinhala output updates automatically while typing: මම ගෙදර යනවා",
+      "category": {
+        "inputType": "Empty/cleared input handling • Simple sentence • S (≤30 characters) • Real-time output update behavior",
+        "sentenceFocus": "",
+        "qualityFocus": ""
+      },
+      "description": "Real-time Sinhala output update"
+    },
+    {
+      "id": "Neg_UI_0001",
+      "name": "Input field clear button",
+      "lengthType": "S",
+      "input": "(Enter text then click clear)",
+      "expectedOutput": "Input field should clear completely",
+      "category": {
+        "inputType": "Empty/cleared input handling • Simple sentence • S (≤30 characters) • Error handling / input validation",
+        "sentenceFocus": "",
+        "qualityFocus": ""
+      },
+      "description": "Input field clear button"
+    }
+  ]
+}

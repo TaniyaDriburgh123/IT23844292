@@ -1,3 +1,13 @@
+<<<<<<< HEAD
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+=======
 # Logs
 logs
 *.log
@@ -137,3 +147,4 @@ dist
 # Vite logs files
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
+>>>>>>> 15b84b3c1522a4f7da16d0a22f8cf3b9f698c0ec
